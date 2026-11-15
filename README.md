@@ -22,7 +22,7 @@ The site is hosted on Netlify, which serves this repo's `main` branch, so pushin
 4. No settings to pick: each team gets 10 cards, 20 seconds a card, from all categories. Cards come in pairs from the same tier, one for each team, so both teams climb the same ladder from easy to hard.
 5. Cards go Warm-up → Slippery → Brain melt → Boss round → **Impossible** (decoys that read like real English sentences). Hints cost points.
 
-Also: full English / नेपाली switch (with Nepali numerals), a solo Practice mode, and 165 cards.
+Also: full English / नेपाली switch (with Nepali numerals), a solo Practice mode, and 131 cards.
 
 ## How phones connect
 

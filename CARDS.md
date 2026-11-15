@@ -162,8 +162,23 @@ Some short cards were still loved: *Tea Edge*, *Ouch Are*, *Thus, Sign!*, *Thumb
 | Cue, Panda! Lol! | कुपण्डोल (Kupondole) | Slippery | place |
 | Pushed A Curry | पुस्तकारी (Pustakari) | Slippery | food |
 | Full cone? Come, Ma! Fool, I sense, sir. | फूलको आँखामा फूलै संसार (Phoolko Aankhama Phoolai Sansar) | Impossible | song |
+| Must Hang A Loo | मुस्ताङ आलु (Mustang aloo) | Slippery | food |
+| Badge, Pa! Code, Ah! | भेज पकौडा (Veg pakoda) | Slippery | food |
+| Yeah, Tibia! | यती बियर (Yeti beer) | Slippery | food |
+| Chatter, Marie! | चतामरी (Chatamari) | Slippery | food |
+| Tom! A body! | तामा बोडी (Tama bodi) | Slippery | food |
+| But pack, yo! | भात पाक्यो (Bhat pakyo) | Slippery | food |
+| Pierrot? Bayou! | पिरो भयो (Piro bhayo) | Slippery | food |
+| Joel! Mow! Mow! | झोल मोमो (Jhol momo) | Slippery | food |
+| Why? Why? Sad Echo! | वाइवाइ सादेको (Wai wai sadeko) | Brain melt | food |
+| Ah, Luke! Oh, Archer! | आलुको अचार (Aaluko achar) | Brain melt | food |
+| Tuck Olly? Car? Nah! | थकाली खाना (Thakali khana) | Brain melt | food |
+| Lacquer, Mary! | लाखामरी (Lakhamari) | Brain melt | food |
+| Ollie, Katie can use! | अलिकति खानुस् (Alikati khanus) | Brain melt | food |
+| Noon? Dare I? Buy, yo! | नुन धेरै भयो (Nun dherai bhayo) | Boss | food |
+| Kay? Can a man lug, chuh? | के खाना मन लाग्छ? (Ke khana man lagchha?) | Boss | food |
 
-Note: *Cue, Panda! Lol!* and *Cook Two, Ma! Cook Two!* were reworded on 12 Nov 2026. The old versions (*Cue, Panda! Lay!* and *Cook Two Macs! Cook Two!*) keep their old votes in the database.
+Note: *Cue, Panda! Lol!* and *Cook Two, Ma! Cook Two!* were reworded on 12 Nov 2026. The 15 food cards from *Must Hang A Loo* down were added on 15 Nov 2026. The old versions (*Cue, Panda! Lay!* and *Cook Two Macs! Cook Two!*) keep their old votes in the database.
 
 ## Whack list (removed 12 Nov 2026)
 
