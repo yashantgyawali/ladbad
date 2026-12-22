@@ -28,6 +28,7 @@ button{-webkit-user-select:none;user-select:none}
 h1,h2,h3,p{margin:0}
 h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spacing:-.01em}
 .muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .grow{flex:1}
 .row{display:flex;gap:12px;align-items:center}
 .row>*{min-width:0}
@@ -206,7 +207,7 @@ h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spaci
       <button class="pill corner" id="lang" type="button" data-lang aria-label="Switch language"></button>
     </div>
     <div class="stack">
-      <h1 class="brand"><img src="logo-full.png" alt="लडबड Ladbad" width="560" height="423"></h1>
+      <h1 class="brand"><img src="logo-full.png" alt="" width="560" height="423"><span class="sr">Ladbad: guess the gibberish, Nepali edition</span></h1>
     </div>
     <div class="hero" id="hero" role="button" tabindex="0" aria-label="Flip the example card">
       <div class="card c1">
@@ -221,16 +222,18 @@ h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spaci
       </div>
     </div>
     <div class="stack">
-      <p class="lede" data-t="lede"></p>
+      <p class="lede" data-t="lede">The reader's phone shows English gibberish. Everyone else sees the real Nepali. Read it out loud until the Nepali comes out, and your team scores.</p>
     </div>
     <div class="grow"></div>
     <div class="stack">
-      <button class="btn primary" id="go-create" type="button" data-t="create"></button>
-      <button class="btn" id="go-join" type="button" data-t="join"></button>
+      <button class="btn primary" id="go-create" type="button" data-t="create">Start a room</button>
+      <button class="btn" id="go-join" type="button" data-t="join">Join a room</button>
       <div class="row" style="justify-content:center;gap:4px">
-        <button class="link" id="go-how" type="button" data-t="how"></button>
+        <button class="link" id="go-how" type="button" data-t="how">How to play</button>
         <span class="muted">·</span>
-        <button class="link" id="go-flip" type="button" data-t="practice"></button>
+        <button class="link" id="go-flip" type="button" data-t="practice">Practice alone</button>
+        <span class="muted">·</span>
+        <a class="link" href="https://tumlet.com/ladbad/">Tumlet</a>
       </div>
     </div>
   </section>
@@ -243,7 +246,7 @@ h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spaci
       <span style="width:44px"></span>
     </div>
     <ol class="steps" id="how-steps"></ol>
-    <p class="tip" data-t="howTip"></p>
+    <p class="tip" data-t="howTip">It works like a real card game. The reader holds the front of the card and everyone else sees the back.</p>
     <div class="grow"></div>
     <button class="btn primary" type="button" id="how-go" data-t="create"></button>
   </section>
