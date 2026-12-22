@@ -5,13 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:image" content="https://ladbad.tumlet.com/icon-192.png">
+<title>Ladbad (लडबड) | Guess the Gibberish, Nepali Party Game</title>
+<meta name="description" content="Read silly English out loud until it turns into Nepali. Ladbad is a free Nepali gibberish party game you play in teams on your phones." />
+<link rel="canonical" href="https://ladbad.tumlet.com/" />
+<meta property="og:site_name" content="Tumlet" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ladbad.tumlet.com/" />
+<meta property="og:title" content="Ladbad (लडबड) | Guess the Gibberish, Nepali Party Game" />
+<meta property="og:description" content="Read silly English out loud until it turns into Nepali. Ladbad is a free Nepali gibberish party game you play in teams on your phones." />
+<meta property="og:image" content="https://tumlet.com/ladbad-logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Ladbad (लडबड) | Guess the Gibberish, Nepali Party Game" />
+<meta name="twitter:description" content="Read silly English out loud until it turns into Nepali. Ladbad is a free Nepali gibberish party game you play in teams on your phones." />
+<meta name="twitter:image" content="https://tumlet.com/ladbad-logo.png" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Ladbad", "description": "Read silly English out loud until it turns into Nepali. Ladbad is a free Nepali gibberish party game you play in teams on your phones.", "url": "https://ladbad.tumlet.com/", "applicationCategory": "GameApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "creator": {"@type": "Organization", "@id": "https://tumlet.com/#organization", "name": "Tumlet", "description": "Nepali board game company spreading playfulness across Nepal", "url": "https://tumlet.com/", "logo": {"@type": "ImageObject", "url": "https://tumlet.com/tumlet-logo.png", "width": 967, "height": 266}, "email": "tumletgames@gmail.com", "sameAs": ["https://www.instagram.com/tumlet.boardgames/", "https://www.youtube.com/@tumlet.boardgames"]}, "publisher": {"@type": "Organization", "@id": "https://tumlet.com/#organization", "name": "Tumlet", "description": "Nepali board game company spreading playfulness across Nepal", "url": "https://tumlet.com/", "logo": {"@type": "ImageObject", "url": "https://tumlet.com/tumlet-logo.png", "width": 967, "height": 266}, "email": "tumletgames@gmail.com", "sameAs": ["https://www.instagram.com/tumlet.boardgames/", "https://www.youtube.com/@tumlet.boardgames"]}}</script>
 <!-- Google Analytics (G-RBBW0WK1B4). Skipped on localhost so testing does not count as visits. -->
 <script>if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) (function(){ var g = document.createElement("script"); g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=G-RBBW0WK1B4"; document.head.appendChild(g); })();
 window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); } gtag("js", new Date()); gtag("config", "G-RBBW0WK1B4");</script>
 </head>
 <body>
-<title>Ladbad</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="theme-color" content="#FBF3E6">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -41,6 +53,7 @@ button{-webkit-user-select:none;user-select:none}
 h1,h2,h3,p{margin:0}
 h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spacing:-.01em}
 .muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .grow{flex:1}
 .row{display:flex;gap:12px;align-items:center}
 .row>*{min-width:0}
@@ -219,7 +232,7 @@ h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spaci
       <button class="pill corner" id="lang" type="button" data-lang aria-label="Switch language"></button>
     </div>
     <div class="stack">
-      <h1 class="brand"><img src="logo-full.png" alt="लडबड Ladbad" width="560" height="423"></h1>
+      <h1 class="brand"><img src="logo-full.png" alt="" width="560" height="423"><span class="sr">Ladbad: guess the gibberish, Nepali edition</span></h1>
     </div>
     <div class="hero" id="hero" role="button" tabindex="0" aria-label="Flip the example card">
       <div class="card c1">
@@ -234,16 +247,18 @@ h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spaci
       </div>
     </div>
     <div class="stack">
-      <p class="lede" data-t="lede"></p>
+      <p class="lede" data-t="lede">The reader's phone shows English gibberish. Everyone else sees the real Nepali. Read it out loud until the Nepali comes out, and your team scores.</p>
     </div>
     <div class="grow"></div>
     <div class="stack">
-      <button class="btn primary" id="go-create" type="button" data-t="create"></button>
-      <button class="btn" id="go-join" type="button" data-t="join"></button>
+      <button class="btn primary" id="go-create" type="button" data-t="create">Start a room</button>
+      <button class="btn" id="go-join" type="button" data-t="join">Join a room</button>
       <div class="row" style="justify-content:center;gap:4px">
-        <button class="link" id="go-how" type="button" data-t="how"></button>
+        <button class="link" id="go-how" type="button" data-t="how">How to play</button>
         <span class="muted">·</span>
-        <button class="link" id="go-flip" type="button" data-t="practice"></button>
+        <button class="link" id="go-flip" type="button" data-t="practice">Practice alone</button>
+        <span class="muted">·</span>
+        <a class="link" href="https://tumlet.com/ladbad/">Tumlet</a>
       </div>
     </div>
   </section>
@@ -256,7 +271,7 @@ h2{font-size:30px;font-weight:800;line-height:1.1;text-wrap:balance;letter-spaci
       <span style="width:44px"></span>
     </div>
     <ol class="steps" id="how-steps"></ol>
-    <p class="tip" data-t="howTip"></p>
+    <p class="tip" data-t="howTip">It works like a real card game. The reader holds the front of the card and everyone else sees the back.</p>
     <div class="grow"></div>
     <button class="btn primary" type="button" id="how-go" data-t="create"></button>
   </section>
